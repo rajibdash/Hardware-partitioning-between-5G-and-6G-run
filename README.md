@@ -6,7 +6,7 @@ When deploying Multi-RAT Spectrum Sharing (MRSS) on 6G-capable RAN hardware at s
 6G splits physical compute and radio resources across shared baseband and radio units. Instead of requiring separate physical 
 networks, modern RAN architectures partition resources dynamically across three primary layers.
 
-Alternative, MRSS Arbitrator which can split radio resources between 5G and 6G which sits in 6G RAN SW.
+The anchor __MRSS Arbitrator__ which can split radio resources between 5G and 6G which sits in 6G RAN SW.
 
 What is architectural trade-off here, 6G Hardware vs. Legacy 5G Hardware?
 
