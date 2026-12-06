@@ -39,14 +39,16 @@ To achieve commercial viability and meet strict energy-per-bit targets, 6G hardw
 
 ## 3. End-to-End Real-Deployment Hardware Architecture Diagram
 
-The following architectural blueprint illustrates the physical hardware partitioning across the Cell Site, Far Edge, and Regional Core without O-RAN intermediary layers:
+The following architectural blueprint illustrates the physical hardware partitioning across 
+the Cell Site, Far Edge, and Regional Core without O-RAN intermediary layers:
 
 ```text
+
 +---------------------------------------------------------------------------------------------------+
 |                                   6G SUSTAINABLE DEPLOYMENT TOPOLOGY                              |
 +---------------------------------------------------------------------------------------------------+
 
-[1. CELL SITE / ANTENNA TIER]  (Power Envelope: High RF Efficiency + Passive Reflection)
+[1. CELL SITE(gNB) / ANTENNA TIER]  (Power Envelope: High RF Efficiency + Passive Reflection)
 +-------------------------------------------------------+     +-------------------------------------+
 | Active Giga-MIMO Radio & ISAC Array (FR3: 7-24 GHz)   |     | Passive / Semi-Passive RIS Panels   |
 | - 256T256R GaN/CMOS RFICs                             |     | - Metamaterial Beam Steering        |
@@ -66,10 +68,10 @@ The following architectural blueprint illustrates the physical hardware partitio
 |  +---------------------------------------------------------------------------------------------+  |
 |  | Hardware-Partitioned Compute Fabric (Dynamic Time/Space Slicing)                            |  |
 |  |                                                                                             |  |
-|  | [Partition A: Deterministic RAN & ISAC]        [Partition B: Multi-Tenant Edge AI]         |  |
-|  | - AI-Native L1 PHY (Neural Rx, Channel Est.)   - Enterprise AI Inference / Local Agents    |  |
-|  | - Radar/Sensing Point-Cloud Extraction         - Real-Time Digital Twin Telemetry          |  |
-|  | - Executed on: Tensor/Vector Baseband + GPU    - Executed on: Reclaimed GPU/NPU Slices     |  |
+|  | [Partition A: Deterministic RAN & ISAC]        [Partition B: Multi-Tenant Edge AI]          |  |
+|  | - AI-Native L1 PHY (Neural Rx, Channel Est.)   - Enterprise AI Inference / Local Agents     |  |
+|  | - Radar/Sensing Point-Cloud Extraction         - Real-Time Digital Twin Telemetry           |  |
+|  | - Executed on: Tensor/Vector Baseband + GPU    - Executed on: Reclaimed GPU/NPU Slices      |  |
 |  +---------------------------------------------------------------------------------------------+  |
 |  | Host Control CPU (ARM / RISC-V Low-Power Cores): L3 RRC, Local Telemetry, Thermal Governor  |  |
 |  +---------------------------------------------------------------------------------------------+  |
@@ -85,6 +87,7 @@ The following architectural blueprint illustrates the physical hardware partitio
 |  | - Sensing Data Offload Filter   |   | - 6G Sensing Core (Multi-Cell Object Fusion)          |  |
 |  +---------------------------------+   +-------------------------------------------------------+  |
 +---------------------------------------------------------------------------------------------------+
+
 ```
 
 ---
